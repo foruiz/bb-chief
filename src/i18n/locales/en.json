@@ -5,17 +5,17 @@
     "logoLabel": "BB Chief, go to menu"
   },
   "recovery": {
-    "title": "Saved match",
-    "description": "A previous match was found. Would you like to continue it or start a new one?",
+    "title": "Match in progress",
+    "description": "A match in progress has been found. Would you like to continue it or start a new one?",
     "continue": "Continue match",
-    "discard": "Discard and start a new match"
+    "discard": "Back"
   },
   "match": {
     "confirmNew": {
       "title": "Start a new match?",
-      "description": "The current match is not finished. If you continue, you will lose its scoreboard, turns and action history.",
+      "description": "The current match has not finished yet. If you continue, you will lose its scoreboard, turns and action history for undoing moves.",
       "confirm": "Discard and start new match",
-      "cancel": "Continue current match"
+      "cancel": "Back"
     }
   },
   "storage": {
@@ -206,6 +206,20 @@
   },
   "help": {
     "title": "Help",
+    "tabs": {
+      "label": "Help sections",
+      "skills": "Skills",
+      "tables": "Tables"
+    },
+    "tables": {
+      "dice": "Dice",
+      "reference": "Rulebook, p. {page}",
+      "range": "Roll",
+      "result": "Result",
+      "effect": "Effect",
+      "notes": "Notes",
+      "pending": "Pending"
+    },
     "searchLabel": "Search help",
     "searchPlaceholder": "Type at least 3 letters",
     "clearSearch": "Clear search",
@@ -216,10 +230,10 @@
   "menu": {
     "title": "Menu",
     "subtitle": "What would you like to do?",
-    "startMatch": "Start match",
-    "continueMatch": "Continue match",
-    "continueMatchHint": "Return to the scoreboard of the match in progress.",
-    "startMatchHint": "Set up a match and open the scoreboard.",
+    "startMatch": "New Match",
+    "continueMatch": "Continue Match",
+    "continueMatchHint": "Return to the match in progress.",
+    "startMatchHint": "Set up and start a new match.",
     "help": "Help",
     "helpHint": "Search skills and their rules."
   }

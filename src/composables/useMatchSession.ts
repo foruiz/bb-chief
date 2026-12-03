@@ -172,9 +172,9 @@ export function useMatchSession() {
     }
   }
 
-  async function cancelAndOpenMatch() {
+  async function cancelAndBackMenu() {
     cancelNewMatch()
-    await router.push('/match')
+    await router.push('/menu')
   }
 
   async function confirmAndPrepareNewMatch() {
@@ -201,7 +201,7 @@ export function useMatchSession() {
     undo,
     prepareNewMatch,
     cancelNewMatch,
-    cancelAndOpenMatch,
+    cancelAndBackMenu,
     confirmAndPrepareNewMatch,
   }
 }

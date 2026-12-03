@@ -27,7 +27,7 @@ const INPUT: CreateMatchInput = {
   away: { name: 'Humanos', race: 'Humanos', rerolls: 2 },
 }
 
-const CANCEL_TEXT = 'Seguir con la partida actual'
+const CANCEL_TEXT = 'Volver'
 
 function createTestRouter() {
   return createRouter({
@@ -100,7 +100,7 @@ describe('confirmación de nueva partida', () => {
     cancel?.click()
     await flushPromises()
 
-    expect(router.currentRoute.value.path).toBe('/match')
+    expect(router.currentRoute.value.path).toBe('/menu')
     expect(findButtonByText(CANCEL_TEXT)).toBeUndefined()
 
     app.unmount()
