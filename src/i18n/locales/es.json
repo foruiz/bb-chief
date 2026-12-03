@@ -5,17 +5,17 @@
     "logoLabel": "BB Chief, ir al menú"
   },
   "recovery": {
-    "title": "Partida guardada",
-    "description": "Se ha encontrado una partida anterior. ¿Quieres continuarla o empezar una nueva?",
-    "continue": "Continuar partida",
-    "discard": "Descartar y empezar una nueva"
+    "title": "Partido en curso",
+    "description": "Se ha encontrado un partido en curso. ¿Quieres continuarlo o empezar uno nuevo?",
+    "continue": "Continuar partido",
+    "discard": "Volver"
   },
   "match": {
     "confirmNew": {
-      "title": "¿Empezar una nueva partida?",
-      "description": "La partida actual todavía no ha terminado. Si continúas, perderás su marcador, sus turnos y el historial para deshacer acciones.",
-      "confirm": "Descartar y empezar nueva",
-      "cancel": "Seguir con la partida actual"
+      "title": "¿Empezar un nuevo partido?",
+      "description": "El partido actual todavía no ha terminado. Si continúas, perderás su marcador, sus turnos y el historial para deshacer acciones.",
+      "confirm": "Descartar y empezar nuevo",
+      "cancel": "Volver"
     }
   },
   "storage": {
@@ -206,6 +206,20 @@
   },
   "help": {
     "title": "Ayuda",
+    "tabs": {
+      "label": "Secciones de ayuda",
+      "skills": "Habilidades",
+      "tables": "Tablas"
+    },
+    "tables": {
+      "dice": "Dado",
+      "reference": "Reglamento, pág. {page}",
+      "range": "Tirada",
+      "result": "Resultado",
+      "effect": "Efecto",
+      "notes": "Notas",
+      "pending": "Pendiente"
+    },
     "searchLabel": "Buscar en la ayuda",
     "searchPlaceholder": "Escribe al menos 3 letras",
     "clearSearch": "Borrar búsqueda",
@@ -216,10 +230,10 @@
   "menu": {
     "title": "Menú",
     "subtitle": "¿Qué quieres hacer?",
-    "startMatch": "Comenzar partido",
-    "continueMatch": "Continuar partida",
-    "continueMatchHint": "Vuelve al marcador de la partida en curso.",
-    "startMatchHint": "Configura un encuentro y abre el marcador.",
+    "startMatch": "Nuevo Partido",
+    "continueMatch": "Continuar Partido",
+    "continueMatchHint": "Vuelve al partido en curso.",
+    "startMatchHint": "Configura y comienza un nuevo partido.",
     "help": "Ayuda",
     "helpHint": "Busca habilidades y sus reglas."
   }

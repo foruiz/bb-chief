@@ -15,7 +15,7 @@ const {
   showNewMatchConfirmation,
   storageWarning,
   initializeSession,
-  cancelAndOpenMatch,
+  cancelAndBackMenu,
   confirmAndPrepareNewMatch,
 } = useMatchSession()
 
@@ -171,7 +171,7 @@ onBeforeUnmount(() => {
             <button
               type="button"
               class="min-h-12 rounded-xl border border-bb-border px-4 py-3 font-bold text-bb-text transition hover:bg-bb-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bb-blue"
-              @click="cancelAndOpenMatch"
+              @click="cancelAndBackMenu"
             >
               {{ t('match.confirmNew.cancel') }}
             </button>

@@ -36,14 +36,14 @@ describe('MenuView', () => {
     i18n.global.locale.value = 'es'
   })
 
-  it('muestra las opciones Comenzar partido y Ayuda', () => {
+  it('muestra las opciones Nuevo Partido y Ayuda', () => {
     return mountMenu().then(({ wrapper }) => {
-      expect(wrapper.find('[data-testid="menu-start"]').text()).toContain('Comenzar partido')
+      expect(wrapper.find('[data-testid="menu-start"]').text()).toContain('Nuevo Partido')
       expect(wrapper.find('[data-testid="menu-help"]').text()).toContain('Ayuda')
     })
   })
 
-  it('Comenzar partido abre la configuración cuando no hay partida en curso', async () => {
+  it('Nuevo Partido abre la configuración cuando no hay partida en curso', async () => {
     const { wrapper, router } = await mountMenu()
 
     await wrapper.find('[data-testid="menu-start"]').trigger('click')

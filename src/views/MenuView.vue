@@ -48,14 +48,14 @@ async function openHelp() {
         v-if="hasActiveMatch"
         data-testid="menu-continue"
         type="button"
-        class="flex w-full items-center gap-4 rounded-2xl border border-amber-400 bg-amber-400 p-4 text-left text-amber-950 shadow-sm transition hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
+        class="flex w-full items-center gap-4 rounded-2xl border border-amber-400 bg-amber-400 p-4 text-left text-bb-text shadow-sm transition hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
         @click="continueMatch"
       >
-        <BallIcon class="size-14 shrink-0 text-bb-text" />
+        <BallIcon class="size-14 shrink-0" />
 
         <span class="min-w-0">
           <span class="block font-display text-2xl font-bold">{{ t('menu.continueMatch') }}</span>
-          <span class="block text-sm text-amber-900">{{ t('menu.continueMatchHint') }}</span>
+          <span class="block text-sm text-bb-muted">{{ t('menu.continueMatchHint') }}</span>
         </span>
       </button>
 
@@ -65,7 +65,7 @@ async function openHelp() {
         class="flex items-center gap-4 rounded-2xl border border-bb-border bg-bb-surface p-4 text-left text-bb-text shadow-sm transition hover:border-bb-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bb-blue"
         @click="prepareNewMatch"
       >
-        <ConfroIcon class="size-14 shrink-0 text-bb-text" />
+        <ConfroIcon class="size-14 shrink-0" />
 
         <span class="min-w-0">
           <span class="block font-display text-2xl font-bold">{{ t('menu.startMatch') }}</span>
@@ -79,7 +79,7 @@ async function openHelp() {
         class="flex items-center gap-4 rounded-2xl border border-bb-border bg-bb-surface p-4 text-left text-bb-text shadow-sm transition hover:border-bb-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bb-blue"
         @click="openHelp"
       >
-        <HelpIcon class="size-14 shrink-0 text-bb-text" />
+        <HelpIcon class="size-14 shrink-0" />
 
         <span class="min-w-0">
           <span class="block font-display text-2xl font-bold">{{ t('menu.help') }}</span>
