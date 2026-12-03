@@ -1,0 +1,688 @@
+{
+  "metadata": {
+    "title": {
+      "es": "Tablas de Blood Bowl",
+      "en": "Blood Bowl Tables"
+    },
+    "edition": "Blood Bowl Third Season Edition 2025",
+    "source": "blood_bowl_rules_2025.pdf (español) y blood_bowl_rules_2025_en.pdf (inglés)",
+    "version": "1.1.0",
+    "notes": [
+      "pagina_reglamento es la página impresa, igual en ambas ediciones. pagina_pdf corresponde al PDF en español.",
+      "Los campos en inglés proceden de blood_bowl_rules_2025_en.pdf. Los valores numéricos, rangos e identificadores coinciden con la versión en español.",
+      "Los campos desde y hasta indican el rango de resultados del dado. Cuando un resultado es único, desde y hasta tienen el mismo valor.",
+      "Las tablas de modificadores (pase, interceptación, lanzamiento, placaje) y los gráficos de alcance, desviación y empuje no se incluyen: no son tablas de resultado por tirada."
+    ]
+  },
+  "tablas": [
+    {
+      "id": "clima",
+      "nombre": {
+        "es": "Clima",
+        "en": "Weather"
+      },
+      "dado": "2D6",
+      "pagina_reglamento": 46,
+      "pagina_pdf": 26,
+      "resultados": [
+        {
+          "desde": 2,
+          "hasta": 2,
+          "id": "calor_asfixiante",
+          "nombre": {
+            "es": "Calor asfixiante",
+            "en": "Sweltering Heat"
+          },
+          "efecto": {
+            "es": "Algunos jugadores se desmayan por el calor. Al final de cada entrada en la que esta condición climatológica esté activa, un Entrenador tira 1D3 y a continuación cada Entrenador determina al azar ese mismo número de jugadores de su equipo que estuvieran en el campo cuando terminó la entrada. Dichos jugadores son colocados en la zona de Reservas de su equipo y no podrán ser desplegados en la siguiente entrada.",
+            "en": "Some players faint from the heat. At the end of each Drive while this condition is active, one Coach rolls a D3 and each Coach randomly selects that many of their players who were on the pitch when the Drive ended. Selected players are placed in the Reserves box and cannot be set up for the next Drive."
+          }
+        },
+        {
+          "desde": 3,
+          "hasta": 3,
+          "id": "muy_soleado",
+          "nombre": {
+            "es": "Muy soleado",
+            "en": "Very Sunny"
+          },
+          "efecto": {
+            "es": "Aplica un modificador de -1 a todos los chequeos de Pase.",
+            "en": "Apply a -1 modifier to all Passing Ability Tests."
+          }
+        },
+        {
+          "desde": 4,
+          "hasta": 10,
+          "id": "clima_perfecto",
+          "nombre": {
+            "es": "Clima perfecto",
+            "en": "Perfect Conditions"
+          },
+          "efecto": {
+            "es": "Ni demasiado frío ni demasiado calor. No hay efectos adicionales.",
+            "en": "Ideal conditions for Blood Bowl. No additional effects."
+          }
+        },
+        {
+          "desde": 11,
+          "hasta": 11,
+          "id": "lluvioso",
+          "nombre": {
+            "es": "Lluvioso",
+            "en": "Pouring Rain"
+          },
+          "efecto": {
+            "es": "Aplica un modificador de -1 a las tiradas para intentar atrapar o recoger el balón, o para intentar interceptar una acción de Pase.",
+            "en": "Apply a -1 modifier to attempts to pick up or Catch the ball, and to attempts to Intercept a Pass Action."
+          }
+        },
+        {
+          "desde": 12,
+          "hasta": 12,
+          "id": "ventisca",
+          "nombre": {
+            "es": "Ventisca",
+            "en": "Blizzard"
+          },
+          "efecto": {
+            "es": "Aplica un modificador adicional de -1 a los intentos de forzar la marcha. Además, cuando un jugador realice una acción de Pase, solo podrá intentar hacer un Pase rápido o un Pase corto.",
+            "en": "Apply an additional -1 modifier to Rush attempts. When a player makes a Pass Action, they may only attempt a Quick Pass or a Short Pass."
+          }
+        }
+      ]
+    },
+    {
+      "id": "evento_patada_inicial",
+      "nombre": {
+        "es": "Eventos de patada inicial",
+        "en": "Kick-off Events"
+      },
+      "dado": "2D6",
+      "pagina_reglamento": 48,
+      "pagina_pdf": 28,
+      "resultados": [
+        {
+          "desde": 2,
+          "hasta": 2,
+          "id": "arbitro_intimidado",
+          "nombre": {
+            "es": "Árbitro intimidado",
+            "en": "Get the Ref"
+          },
+          "efecto": {
+            "es": "Cada equipo recibe un Incentivo de Soborno gratuito. Este Incentivo debe usarse antes del final del partido o se pierde.",
+            "en": "Each team receives one free Bribe Inducement. It must be used before the end of the game or it is lost."
+          }
+        },
+        {
+          "desde": 3,
+          "hasta": 3,
+          "id": "tiempo_muerto",
+          "nombre": {
+            "es": "Tiempo muerto",
+            "en": "Time-out"
+          },
+          "efecto": {
+            "es": "Si la ficha de turno del equipo pateador está en el turno 6, 7 u 8 de esa parte, ambos equipos mueven su ficha de turno un espacio hacia atrás. Si no es así, ambos equipos mueven su ficha de turno un espacio hacia delante.",
+            "en": "If the kicking team's Turn Marker is on turn 6, 7 or 8 of the half, both teams move their Turn Marker back one space. Otherwise, both move it forward one space."
+          }
+        },
+        {
+          "desde": 4,
+          "hasta": 4,
+          "id": "defensa_solida",
+          "nombre": {
+            "es": "Defensa sólida",
+            "en": "Solid Defence"
+          },
+          "efecto": {
+            "es": "El Entrenador del equipo pateador elige hasta 1D3+3 jugadores Desmarcados de su equipo. Dichos jugadores son retirados del campo y desplegados de nuevo siguiendo todas las restricciones normales de despliegue.",
+            "en": "The kicking team's Coach selects up to D3+3 Open players. They are removed from the pitch and can be set up again following all the usual setup restrictions."
+          }
+        },
+        {
+          "desde": 5,
+          "hasta": 5,
+          "id": "patada_alta",
+          "nombre": {
+            "es": "Patada alta",
+            "en": "High Kick"
+          },
+          "efecto": {
+            "es": "Un jugador Desmarcado del equipo receptor puede ser colocado inmediatamente en la casilla en la que va a caer el balón.",
+            "en": "One Open player on the receiving team may immediately be placed in the square where the ball is going to land."
+          }
+        },
+        {
+          "desde": 6,
+          "hasta": 6,
+          "id": "los_hinchas_animan",
+          "nombre": {
+            "es": "Los hinchas animan",
+            "en": "Cheering Fans"
+          },
+          "efecto": {
+            "es": "Cada Entrenador tira 1D6 y le suma el número de Animadoras de su Hoja de plantilla. La primera acción de Placaje realizada en el siguiente turno del Entrenador que haya sacado un total más alto en esta tirada recibe un apoyo ofensivo adicional. Si la tirada ha sido un empate, ambos Entrenadores reciben este beneficio durante su siguiente turno.",
+            "en": "Each Coach rolls a D6 and adds the number of Cheerleaders on their Team Roster. The first Block Action performed in the next Turn of the Coach with the highest total gains an additional Offensive Assist. If tied, both Coaches gain this benefit in their next Turn."
+          }
+        },
+        {
+          "desde": 7,
+          "hasta": 7,
+          "id": "entrenador_brillante",
+          "nombre": {
+            "es": "Entrenador brillante",
+            "en": "Brilliant Coaching"
+          },
+          "efecto": {
+            "es": "Cada Entrenador tira 1D6 y le suma el número de Ayudantes del Entrenador de su Hoja de plantilla. El Entrenador que haya sacado un total más alto en esta tirada, o ambos Entrenadores en caso de empate, obtiene una Segunda oportunidad gratuita para la entrada que va a jugarse. Si esta Segunda oportunidad no se usa antes del final de esa entrada, se pierde.",
+            "en": "Each Coach rolls a D6 and adds the number of Assistant Coaches on their Team Roster. The Coach with the highest total, or both if tied, gains a free Team Re-roll for the Drive ahead. If unused by the end of that Drive, it is lost."
+          }
+        },
+        {
+          "desde": 8,
+          "hasta": 8,
+          "id": "clima_cambiante",
+          "nombre": {
+            "es": "Clima cambiante",
+            "en": "Changing Weather"
+          },
+          "efecto": {
+            "es": "Haz inmediatamente una nueva tirada en la tabla de Clima. Si el nuevo resultado es «Clima perfecto», el balón se escora (3) antes de caer al suelo.",
+            "en": "Immediately make a new roll on the Weather Table. If the new result is Perfect Conditions, the ball Scatters (3) in the air before landing."
+          },
+          "referencia": "clima"
+        },
+        {
+          "desde": 9,
+          "hasta": 9,
+          "id": "anticipacion",
+          "nombre": {
+            "es": "Anticipación",
+            "en": "Quick Snap"
+          },
+          "efecto": {
+            "es": "El Entrenador del equipo receptor elige hasta 1D3+3 jugadores Desmarcados de su equipo. Dichos jugadores pueden moverse inmediatamente una casilla en cualquier dirección, incluso entrando en la mitad contraria del campo.",
+            "en": "The receiving team's Coach selects up to D3+3 Open players. They may immediately move one square in any direction, even into the opposition's half."
+          }
+        },
+        {
+          "desde": 10,
+          "hasta": 10,
+          "id": "a_la_carga",
+          "nombre": {
+            "es": "¡A la carga!",
+            "en": "Charge!"
+          },
+          "efecto": {
+            "es": "El Entrenador del equipo pateador elige hasta 1D3+3 jugadores Desmarcados de su equipo. Dichos jugadores se pueden activar uno tras otro, como si fuera el turno de su equipo, y realizar una acción de Movimiento gratuita. Uno de ellos puede realizar en su lugar una acción de Penetración gratuita, otro puede realizar en su lugar una acción de Lanzar compañero gratuita, y otro puede realizar en su lugar una acción de Patear compañero gratuita. Si uno de los jugadores elegidos se Cae o es Derribado durante su activación, ya no se pueden activar más jugadores y la Carga termina.",
+            "en": "The kicking team's Coach selects up to D3+3 Open players, who may be activated one at a time as if it were their Turn, each performing a free Move Action. One may instead perform a free Blitz Action, one a free Throw Team-mate Action, and one a free Kick Team-mate Action. If a selected player Falls Over or is Knocked Down, no more players may be activated and the Charge ends."
+          }
+        },
+        {
+          "desde": 11,
+          "hasta": 11,
+          "id": "indigestion",
+          "nombre": {
+            "es": "Indigestión",
+            "en": "Dodgy Snack"
+          },
+          "efecto": {
+            "es": "Ambos Entrenadores tiran 1D6. El Entrenador con el total más bajo, o ambos en caso de empate, determina al azar a uno de sus jugadores sobre el campo y tira 1D6. Con 2+, el aperitivo que ha tomado el jugador antes de la entrada no le ha sentado bien, por lo que, mientras dure esa entrada, dicho jugador reduce en 1 su MV y su AR. Con un 1, el aperitivo le ha provocado una evacuación forzosa: coloca al jugador en la zona de Reserva de su equipo, para reflejar que se pasa el resto de la entrada encerrado en la letrina.",
+            "en": "Both Coaches roll a D6. The Coach with the lowest total, or both if tied, randomly selects one of their players on the pitch and rolls a D6. On a 2+, that player reduces their MA and AV by 1 for the Drive. On a 1, place the player in the Reserves box for the rest of the Drive."
+          }
+        },
+        {
+          "desde": 12,
+          "hasta": 12,
+          "id": "invasion_de_campo",
+          "nombre": {
+            "es": "Invasión de campo",
+            "en": "Pitch Invasion"
+          },
+          "efecto": {
+            "es": "Cada Entrenador tira 1D6 y le suma su Factor de Hinchas. El Entrenador que saque un total más bajo, o ambos Entrenadores en caso de empate, selecciona al azar 1D3 jugadores de su equipo que estén sobre el campo. Dichos jugadores son colocados Tumbados boca arriba y quedan Aturdidos.",
+            "en": "Each Coach rolls a D6 and adds their Fan Factor. The Coach with the lowest total, or both if tied, randomly selects D3 of their players on the pitch. Those players are Placed Prone and become Stunned."
+          }
+        }
+      ]
+    },
+    {
+      "id": "heridas",
+      "nombre": {
+        "es": "Heridas",
+        "en": "Injury"
+      },
+      "dado": "2D6",
+      "pagina_reglamento": 66,
+      "pagina_pdf": 48,
+      "resultados": [
+        {
+          "desde": 2,
+          "hasta": 7,
+          "id": "aturdido",
+          "nombre": {
+            "es": "Aturdido",
+            "en": "Stunned"
+          },
+          "efecto": {
+            "es": "El jugador queda Aturdido inmediatamente.",
+            "en": "The player is immediately Stunned."
+          }
+        },
+        {
+          "desde": 8,
+          "hasta": 9,
+          "id": "inconsciente",
+          "nombre": {
+            "es": "Inconsciente",
+            "en": "Knocked-out"
+          },
+          "efecto": {
+            "es": "El jugador queda Inconsciente inmediatamente. Retíralo del campo y colócalo en la zona de Inconscientes de su banquillo.",
+            "en": "The player is immediately Knocked-out. Remove them from the pitch and place them in the Knocked-out box of their dugout."
+          }
+        },
+        {
+          "desde": 10,
+          "hasta": 12,
+          "id": "lesionado",
+          "nombre": {
+            "es": "Lesionado",
+            "en": "Casualty"
+          },
+          "efecto": {
+            "es": "El jugador sufre una lesión. Retíralo del campo y colócalo en la zona de Lesionados de su banquillo. A continuación, el Entrenador del equipo rival hace una tirada de Lesiones contra él.",
+            "en": "The player suffers a Casualty. Remove them from the pitch and place them in the Casualty box of their dugout. The opposing Coach then makes a Casualty Roll for them."
+          }
+        }
+      ]
+    },
+    {
+      "id": "heridas_escurridizos",
+      "nombre": {
+        "es": "Heridas para Escurridizos",
+        "en": "Stunty Injury"
+      },
+      "dado": "2D6",
+      "pagina_reglamento": 66,
+      "pagina_pdf": 48,
+      "resultados": [
+        {
+          "desde": 2,
+          "hasta": 6,
+          "id": "aturdido",
+          "nombre": {
+            "es": "Aturdido",
+            "en": "Stunned"
+          },
+          "efecto": {
+            "es": "El jugador queda Aturdido inmediatamente.",
+            "en": "The player is immediately Stunned."
+          }
+        },
+        {
+          "desde": 7,
+          "hasta": 8,
+          "id": "inconsciente",
+          "nombre": {
+            "es": "Inconsciente",
+            "en": "Knocked-out"
+          },
+          "efecto": {
+            "es": "El jugador queda Inconsciente inmediatamente. Retíralo del campo y colócalo en la zona de Inconscientes de su banquillo.",
+            "en": "The player is immediately Knocked-out. Remove them from the pitch and place them in the Knocked-out box of their dugout."
+          }
+        },
+        {
+          "desde": 9,
+          "hasta": 9,
+          "id": "magullado",
+          "nombre": {
+            "es": "Magullado",
+            "en": "Badly Hurt"
+          },
+          "efecto": {
+            "es": "El jugador sufre una lesión. Retíralo del campo y colócalo en la zona de Lesionados de su banquillo. En una liga, no hagas una tirada de Lesiones por él; en su lugar, el jugador sufre automáticamente el resultado de Magullado de la tabla de Lesiones.",
+            "en": "The player suffers a Casualty. Remove them from the pitch and place them in the Casualty box of their dugout. In League Play, no Casualty Roll is made; they automatically suffer the Badly Hurt result on the Casualty Table."
+          },
+          "referencia": "lesiones"
+        },
+        {
+          "desde": 10,
+          "hasta": 12,
+          "id": "lesionado",
+          "nombre": {
+            "es": "Lesionado",
+            "en": "Casualty"
+          },
+          "efecto": {
+            "es": "El jugador sufre una lesión. Retíralo del campo y colócalo en la zona de Lesionados de su banquillo. A continuación, el Entrenador del equipo rival hace una tirada de Lesiones contra él.",
+            "en": "The player suffers a Casualty. Remove them from the pitch and place them in the Casualty box of their dugout. The opposing Coach then makes a Casualty Roll for them."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesiones",
+      "nombre": {
+        "es": "Lesiones",
+        "en": "Casualty"
+      },
+      "dado": "1D16",
+      "pagina_reglamento": 67,
+      "pagina_pdf": 49,
+      "resultados": [
+        {
+          "desde": 1,
+          "hasta": 8,
+          "id": "magullado",
+          "nombre": {
+            "es": "Magullado",
+            "en": "Badly Hurt"
+          },
+          "efecto": {
+            "es": "El jugador no sufre efectos a largo plazo.",
+            "en": "The player suffers no long-term effects."
+          }
+        },
+        {
+          "desde": 9,
+          "hasta": 10,
+          "id": "apaleado",
+          "nombre": {
+            "es": "Apaleado",
+            "en": "Seriously Hurt"
+          },
+          "efecto": {
+            "es": "El jugador se pierde el próximo partido.",
+            "en": "The player must miss their next game."
+          }
+        },
+        {
+          "desde": 11,
+          "hasta": 12,
+          "id": "herida_grave",
+          "nombre": {
+            "es": "Herida grave",
+            "en": "Serious Injury"
+          },
+          "efecto": {
+            "es": "El jugador sufre una Lesión mal curada y se pierde el próximo partido.",
+            "en": "The player suffers a Niggling Injury and must miss their next game."
+          }
+        },
+        {
+          "desde": 13,
+          "hasta": 14,
+          "id": "herida_permanente",
+          "nombre": {
+            "es": "Herida permanente",
+            "en": "Lasting Injury"
+          },
+          "efecto": {
+            "es": "El jugador sufre una reducción de atributo y se pierde el próximo partido.",
+            "en": "The player suffers a Characteristic reduction and must miss their next game."
+          },
+          "referencia": "reduccion_atributo"
+        },
+        {
+          "desde": 15,
+          "hasta": 16,
+          "id": "muerto",
+          "nombre": {
+            "es": "Muerto",
+            "en": "Dead"
+          },
+          "efecto": {
+            "es": "¡El jugador ha muerto! Bórralo de tu Hoja de plantilla.",
+            "en": "The player is dead! Remove them from your Team Roster."
+          }
+        }
+      ],
+      "notas": [
+        {
+          "es": "El jugador siempre se pierde el resto del partido actual. En partidos de exhibición y en partidos equilibrados, las consecuencias duraderas pueden saltarse para agilizar el juego.",
+          "en": "The player always misses the rest of the current game. In Exhibition and Matched Play these long-term effects can be skipped to speed up the game."
+        },
+        {
+          "es": "Si el jugador afectado tiene un Apotecario o una regla especial asociada a un resultado concreto (normalmente Muerto), se debe tirar por si acaso.",
+          "en": "If the affected player has an Apothecary or a special rule tied to a specific result (usually Dead), roll anyway just in case."
+        }
+      ]
+    },
+    {
+      "id": "reduccion_atributo",
+      "nombre": {
+        "es": "Herida permanente (reducción de atributo)",
+        "en": "Lasting Injury (Characteristic reduction)"
+      },
+      "dado": "1D6",
+      "pagina_reglamento": 67,
+      "pagina_pdf": 49,
+      "resultados": [
+        {
+          "desde": 1,
+          "hasta": 2,
+          "id": "cabeza_fracturada",
+          "nombre": {
+            "es": "Cabeza fracturada",
+            "en": "Head Injury"
+          },
+          "atributo": "AR",
+          "modificador": -1,
+          "efecto": {
+            "es": "-1 AR",
+            "en": "-1 AV"
+          }
+        },
+        {
+          "desde": 3,
+          "hasta": 3,
+          "id": "rodilla_aplastada",
+          "nombre": {
+            "es": "Rodilla aplastada",
+            "en": "Smashed Knee"
+          },
+          "atributo": "MV",
+          "modificador": -1,
+          "efecto": {
+            "es": "-1 MV",
+            "en": "-1 MA"
+          }
+        },
+        {
+          "desde": 4,
+          "hasta": 4,
+          "id": "brazo_roto",
+          "nombre": {
+            "es": "Brazo roto",
+            "en": "Broken Arm"
+          },
+          "atributo": "PS",
+          "modificador": -1,
+          "efecto": {
+            "es": "-1 PS",
+            "en": "-1 PA"
+          }
+        },
+        {
+          "desde": 5,
+          "hasta": 5,
+          "id": "cadera_dislocada",
+          "nombre": {
+            "es": "Cadera dislocada",
+            "en": "Dislocated Hip"
+          },
+          "atributo": "AG",
+          "modificador": -1,
+          "efecto": {
+            "es": "-1 AG",
+            "en": "-1 AG"
+          }
+        },
+        {
+          "desde": 6,
+          "hasta": 6,
+          "id": "rotura_de_hombro",
+          "nombre": {
+            "es": "Rotura de hombro",
+            "en": "Broken Shoulder"
+          },
+          "atributo": "FU",
+          "modificador": -1,
+          "efecto": {
+            "es": "-1 FU",
+            "en": "-1 ST"
+          }
+        }
+      ],
+      "notas": [
+        {
+          "es": "En Movimiento o Fuerza, el atributo simplemente se reduce en 1.",
+          "en": "For Move Allowance and Strength, simply reduce the value by 1."
+        },
+        {
+          "es": "En Pase y Agilidad, el número objetivo aumenta en 1 (los chequeos son más difíciles de superar).",
+          "en": "For Passing Ability and Agility, increase the target number by 1, making the test harder to pass."
+        },
+        {
+          "es": "En Armadura, el número objetivo se reduce en 1 (el rival supera con más facilidad las tiradas de Armadura).",
+          "en": "For Armour Value, reduce the target number by 1, making Armour Rolls against the player easier to pass."
+        },
+        {
+          "es": "Si el atributo ya no puede empeorar, no se aplica la reducción y el resultado se trata como Se pierde el próximo partido.",
+          "en": "If the characteristic cannot be reduced any further, ignore the reduction and treat the result as Miss Next Game."
+        }
+      ]
+    },
+    {
+      "id": "protestar_arbitro",
+      "nombre": {
+        "es": "Protestar al árbitro",
+        "en": "Argue the Call"
+      },
+      "dado": "1D6",
+      "pagina_reglamento": 69,
+      "pagina_pdf": 51,
+      "resultados": [
+        {
+          "desde": 1,
+          "hasta": 1,
+          "id": "te_vas_tu_tambien",
+          "nombre": {
+            "es": "¡Te vas tú también!",
+            "en": "You're Outta Here!"
+          },
+          "efecto": {
+            "es": "El árbitro no está por tonterías y expulsa también al Entrenador por atreverse a cuestionar su autoridad. El jugador es Expulsado igualmente y su Entrenador no puede volver a intentar protestar al árbitro durante el resto del partido.",
+            "en": "The referee also sends off the Coach for questioning their authority. The player stays Sent-off and their Coach cannot Argue the Call again for the rest of the game."
+          }
+        },
+        {
+          "desde": 2,
+          "hasta": 5,
+          "id": "me_da_igual",
+          "nombre": {
+            "es": "¡Me da igual!",
+            "en": "I Don't Care!"
+          },
+          "efecto": {
+            "es": "El árbitro no está interesado en tus argumentos y se mantiene firme en su decisión. El jugador es Expulsado igualmente.",
+            "en": "The referee is not interested in the argument and keeps their decision. The player stays Sent-off."
+          }
+        },
+        {
+          "desde": 6,
+          "hasta": 6,
+          "id": "ahora_que_lo_dices",
+          "nombre": {
+            "es": "«Ahora que lo dices...»",
+            "en": "Well, When You Put It Like That..."
+          },
+          "efecto": {
+            "es": "Los argumentos del Entrenador convencen al árbitro. El jugador es colocado de nuevo en la casilla en la que estaba y no es Expulsado, pero se produce un cambio de turno igualmente.",
+            "en": "The Coach's arguments persuade the referee. The player is placed back in their square and is not Sent-off, but a Turnover still occurs."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dados_placaje",
+      "nombre": {
+        "es": "Dados de placaje (resultados por icono)",
+        "en": "Block Dice (results by icon)"
+      },
+      "dado": "Dado de Placaje",
+      "pagina_reglamento": 62,
+      "pagina_pdf": 44,
+      "resultados": [
+        {
+          "id": "atacante_derribado",
+          "nombre": {
+            "es": "Atacante derribado",
+            "en": "Player Down"
+          },
+          "icono": "attacker_down",
+          "efecto": {
+            "es": "El jugador que realiza la acción de Placaje es Derribado por el jugador blanco, como si este hubiera realizado una acción de Placaje.",
+            "en": "The player performing the Block Action is Knocked Down by the target, as if the target had performed a Block Action."
+          }
+        },
+        {
+          "id": "ambos_jugadores_derribados",
+          "nombre": {
+            "es": "Ambos jugadores derribados",
+            "en": "Both Down"
+          },
+          "icono": "both_down",
+          "efecto": {
+            "es": "Ambos jugadores se derriban el uno al otro en las casillas en las que se encuentran, como si ambos hubieran realizado una acción de Placaje.",
+            "en": "Both players are Knocked Down by each other in the squares they occupy, as if both had performed a Block Action."
+          }
+        },
+        {
+          "id": "empujon",
+          "nombre": {
+            "es": "Empujón",
+            "en": "Push Back"
+          },
+          "icono": "push",
+          "efecto": {
+            "es": "El jugador blanco es empujado una casilla hacia atrás por el jugador que realiza la acción de Placaje, tal como se describe en la siguiente página. A continuación, el jugador que realiza la acción puede hacer un movimiento de impulso para moverse a la casilla que ocupaba el jugador empujado.",
+            "en": "The target is Pushed Back one square by the player performing the Block Action. That player may then Follow-up into the square the Pushed player vacated."
+          }
+        },
+        {
+          "id": "desequilibrado",
+          "nombre": {
+            "es": "Desequilibrado",
+            "en": "Stumble"
+          },
+          "icono": "defender_stumbles",
+          "efecto": {
+            "es": "El blanco hace lo posible por evitar ser apaleado por el atacante. Si el jugador blanco tiene la habilidad Esquivar, este resultado se trata como un Empujón. De lo contrario, se trata como un ¡ZASCA!",
+            "en": "If the target has the Dodge skill, this result counts as Push Back. Otherwise it counts as POW!."
+          }
+        },
+        {
+          "id": "zasca",
+          "nombre": {
+            "es": "¡ZASCA!",
+            "en": "POW!"
+          },
+          "icono": "defender_down",
+          "efecto": {
+            "es": "El blanco sale volando y se estrella contra el suelo. Aplica un resultado de Empujón al jugador blanco, tal como se describe arriba. Además, tras aplicar el resultado de Empujón, el jugador blanco es Derribado inmediatamente en la casilla en la que se encuentra por el jugador que ha realizado la acción de Placaje.",
+            "en": "The target is knocked flying. Apply a Push Back result, then the target is immediately Knocked Down by the player who performed the Block Action in the square they now occupy."
+          }
+        }
+      ],
+      "pendiente": {
+        "es": "El reglamento indica que el dado tiene 6 caras y 5 iconos distintos, pero no dice cuántas caras corresponden a cada icono. Falta confirmar la distribución antes de usar la tabla para tiradas aleatorias.",
+        "en": "The rules state that the die has six faces and five distinct icons, but do not say how many faces each icon has. This distribution must be confirmed before the table is used for random rolls."
+      }
+    }
+  ]
+}
