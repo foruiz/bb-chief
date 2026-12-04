@@ -8,6 +8,7 @@ import Logo from '@/assets/images/bb-chief-v2.svg'
 import BallIcon from '../components/icons/BallIcon.vue'
 import ConfroIcon from '../components/icons/ConfroIcon.vue'
 import HelpIcon from '../components/icons/HelpIcon.vue'
+import SponsorBanner from '../components/sponsors/SponsorBanner.vue'
 
 const { t } = useI18n()
 const router = useRouter()
@@ -32,7 +33,7 @@ async function openHelp() {
 
 <template>
   <main
-    class="relative mx-auto flex h-full w-full max-w-2xl flex-col gap-4 overflow-hidden px-4 py-6 sm:px-6"
+    class="relative mx-auto flex h-full w-full max-w-2xl flex-col gap-4 overflow-hidden px-4 pt-6 sm:px-6"
   >
     <!-- Logo de fondo: decorativo, al 50 % de opacidad y detrás del contenido -->
     <img
@@ -86,6 +87,11 @@ async function openHelp() {
           <span class="block text-sm text-bb-muted">{{ t('menu.helpHint') }}</span>
         </span>
       </button>
+    </div>
+
+    <!-- Banner de patrocinadores: pegado al borde inferior; el margen lo aporta el componente -->
+    <div class="mt-auto w-full">
+      <SponsorBanner />
     </div>
   </main>
 </template>
